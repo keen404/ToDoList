@@ -4,7 +4,62 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
+    <header>
+        <div>Logo</div>
+        <div>App Name</div>
+    </header>
+    <nav>
+        <ul>
+            <li>
+                <button>checkbox</button>
+                <p>Project Name</p>
+            </li>
+            <button popovertarget="add-todos">Add Todos</button>
+            <dialog id="add-todos" popover>
+                <p>This dialog was opened using a popovertargetaction attribute.</p>
+                <button popovertarget="add-todos" popovertargetaction="hide">Close</button>
+            </dialog>
+        </ul>
+    </nav>
+    <main>
+        <article>
+            <button>Checkbox</button>
+            <p>name</p>
+            <button>option</button>
+            <p>Date</p>
+        </article>
+        <button popovertarget="add-todo-item">Add todo Item</button>
+        <dialog id="add-todo-item" popover>
+            <div>
+                <button popovertarget="add-todo-item" popovertargetaction="hide">Close</button>
+            </div>
+            <div>
+                <p>title</p>
+                <input type="text">
+            </div>
+            <div>
+                <p>priority</p>
+                <input type="radio" id="1" name="priority" value="1">
+                <label for="1">มาก</label><br>
+                <input type="radio" id="2" name="priority" value="2">
+                <label for="2">กลางมาก</label><br>
+                <input type="radio" id="3" name="priority" value="3">
+                <label for="3">น้อยมาก</label><br>
+            </div>
+            <div>
+                <p>date</p>
+                <input type="text">
+            </div>
+            <div>
+                <p>description</p>
+                <input type="text">
+            </div>
+            <button>Delete</button>
+        </dialog>
+    </main>
+    <footer></footer>
 </body>
 </html>
