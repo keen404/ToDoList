@@ -18,5 +18,8 @@ export default {
       template: "./src/index.html",
     }),
   ],
+  experiments: {
+    css: true,
+  },
 };
 
