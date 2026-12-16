@@ -4,10 +4,10 @@
 //  todo > todoitem Objectที่มีค่ามากกว่า สามารถAssign Objectที่เล็กกว่าเข้าตัวเองได้
 // ทำให้ตอนสุดทายสามารถจัดการทุกอย่างได้ผ่านObjectก้อนเดียว
 
-export class project {
+export class projectManagement {
     _projects = [];
     constructor () {
-        this._projects.push(new todo("Default"))
+        this._projects.push(new todos("Default"))
     }
 
     get project() {
@@ -20,9 +20,7 @@ export class project {
 
     deleteTodo(booktodoNameTitle) {
         for (let item of this._projects) {
-            
-            if (item.name === booktodoNameTitle) {
-            
+            if (item.name === booktodoNameTitle) {  
                 this._projects.splice(this._projects.indexOf(item), 1);
                 break;
             }
@@ -33,7 +31,7 @@ export class project {
     }
 }
 
-export class todo{ // Tested: Work fine
+export class todos{ // Tested: Work fine
     _todoItems = [];
 
     constructor(name) {
@@ -46,6 +44,9 @@ export class todo{ // Tested: Work fine
 
     get name() {
         return this._name;
+    }
+    set name(name) {
+        this._name = name;
     }
 
     addTodoItem(todoItems) {
@@ -67,12 +68,12 @@ export class todo{ // Tested: Work fine
 }
 
 export class todoItem {
+    _priorirtMeaning = ['มาก', 'กลาง', 'น้อย']
     constructor(title, description = "", dueDate = "", priority= "",) {
         this._title = title;
         this._description = description;
         this._dueDate = dueDate;
-        this._priority = priority;
-        this._note = "";
+        this._priority = priority; // 1 2 3
         this._checklist = false;
     }
 
