@@ -19,8 +19,9 @@
             </li>
             <button popovertarget="add-todos">Add Todos</button>
             <dialog id="add-todos" popover>
-                <p>This dialog was opened using a popovertargetaction attribute.</p>
-                <button popovertarget="add-todos" popovertargetaction="hide">Close</button>
+                <button popovertarget="add-todos" popovertargetaction="hide">X</button>
+                <input type="text" id="todos-name" name="todos-name" required maxlength="16" size="10" />
+                <button>OK</button>
             </dialog>
         </ul>
     </nav>
@@ -34,7 +35,7 @@
         <button popovertarget="add-todo-item">Add todo Item</button>
         <dialog id="add-todo-item" popover>
             <div>
-                <button popovertarget="add-todo-item" popovertargetaction="hide">Close</button>
+                <button popovertarget="add-todo-item" popovertargetaction="hide">X</button>
             </div>
             <div>
                 <p>title</p>
@@ -57,7 +58,7 @@
                 <p>description</p>
                 <input type="text">
             </div>
-            <button>Delete</button>
+            <button>OK</button>
         </dialog>
     </main>
     <footer></footer>
