@@ -13,5 +13,13 @@ Solution: run following command
 2.git commit -m "Remove and ignore node_modules",
 ref:https://dev.to/momentum/what-to-do-if-you-accidentally-committed-your-nodemodules-323o
 
-Problem: ฟังก์ชั่นลบทำงานไม่ถูกต้อง
+Problem: ฟังก์ชั่นลบทำงานไม่ถูกต้อง อันเนื่องจากไม่เทสก่อน
 Solution: ใช้หลักการเทส Boundary Value Analysis หรือ Equivalence Partitioning เพื่อตรวจเสมอ
+
+
+Todo 
+[] ร่างแบบDialogของProjects #done
+[] ทำDialogของปุ่มProjects #done
+[] give element class & id
+[] จัดLayout ด้วยCSS
+
